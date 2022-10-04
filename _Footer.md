@@ -1,1 +1,1 @@
-This is footer
+Less is more
